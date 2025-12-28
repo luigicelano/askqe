@@ -1,0 +1,25 @@
+{
+  "src": "The highest proportions of teenage mothers were in the least developed regions of Brazil (North and Northeast) and in the poorest economic classes.",
+  "tgt": "Las mayores proporciones de madres adolescentes se presentaron en las regiones menos desarrolladas de Brasil (Norte y Nordeste) y en las clases económicas más pobres.",
+  "ref": [
+    "Las mayores proporciones de madres adolescentes se encontraban en las regiones menos desarrolladas de Brasil (Norte y Nordeste) y en las clases económicas más pobres.",
+    "Las mayores proporciones de madres adolescentes se encontraban en las regiones menos desarrolladas de Brasil (Norte y Nordeste) y en las clases económicas más pobres."
+  ],
+  "system": "talp_upc_run1",
+  "lang_src": "en",
+  "lang_tgt": "es",
+  "annotator": "AB/enes",
+  "errors_src": [],
+  "errors_tgt": [
+    {
+      "term": "Norte y Nordeste",
+      "startIndex": 110,
+      "endIndex": 125,
+      "error_category": "Linguistic_conventions",
+      "error_subcategory": "Spelling",
+      "severity": "Minor"
+    }
+  ],
+  "doc_id": "doc71",
+  "bt_tgt": "The highest proportions of teenage mothers were found in the less developed regions of Brazil (North and Northeast) and in the poorest economic classes."
+}

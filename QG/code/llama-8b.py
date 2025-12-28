@@ -9,19 +9,20 @@ from prompt import prompts
 model_id = "meta-llama/Llama-3.1-8B-Instruct"
 
 def main():
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
+    print(f"Using device: {device}")
 
-    tokenizer = AutoTokenizer.from_pretrained(model_id, cache_dir="")
+    tokenizer = AutoTokenizer.from_pretrained(model_id)
     model = AutoModelForCausalLM.from_pretrained(
         model_id,
-        torch_dtype=torch.bfloat16,
-        cache_dir="",
+        torch_dtype="auto",
         device_map="auto",
-    ).to(device)
+        low_cpu_mem_usage=True
+    )
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output_path", type=str)
-    parser.add_argument("--prompt", type=str)
+    parser.add_argument("--output_path", type=str, required=True)
+    parser.add_argument("--prompt", type=str,  required=True)
     args = parser.parse_args()
 
     processed_sentences = set()
