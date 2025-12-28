@@ -1,0 +1,127 @@
+##############################
+# IDEs
+##############################
+.idea/
+*.iml
+
+##############################
+# Python cache / bytecode
+##############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+##############################
+# Virtual environments
+##############################
+.venv/
+venv/
+env/
+ENV/
+
+##############################
+# Packaging / build
+##############################
+build/
+dist/
+*.egg-info/
+.eggs/
+
+##############################
+# Test / coverage
+##############################
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+##############################
+# Logs
+##############################
+*.log
+logs/
+
+##############################
+# OS / editor noise
+##############################
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+##############################
+# Environment / secrets
+##############################
+.env
+.env.*
+*.key
+*.pem
+secrets.yml
+credentials.json
+
+##############################
+# Jupyter
+##############################
+.ipynb_checkpoints/
+
+##############################
+# Data (RAW / GENERATED)
+##############################
+data/raw/
+data/interim/
+data/processed/
+data/tmp/
+
+# Allow metadata / docs only
+!data/README.md
+!data/**/README.md
+
+##############################
+# Models / checkpoints
+##############################
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+##############################
+# Experiment tracking
+##############################
+runs/           # tensorboard
+mlruns/         # MLflow
+wandb/          # Weights & Biases
+lightning_logs/
+
+##############################
+# Hugging Face
+##############################
+.hf/
+.cache/huggingface/
+.cache/torch/
+.cache/transformers/
+
+##############################
+# NLP-specific
+##############################
+*.spm           # sentencepiece
+*.model         # tokenizers / embeddings
+*.vec           # word vectors
+*.ftz           # fastText compressed models
+
+##############################
+# Temporary / local state
+##############################
+.cache/
+.tmp/
+.locks/
+
+##############################
+# Downloads
+##############################
+downloads/
